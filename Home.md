@@ -6,7 +6,7 @@
 
 ### 診断結果
 
-[診断結果の詳細はこちら](https://github.com/251zs02966-hub/assessment.wiki.git)
+[診断結果の詳細はこちら](Results)
 
 ###　ゲームへのリンク
 
