@@ -8,6 +8,6 @@
 
 [診断結果の詳細はこちら](Results)
 
-###　ゲームへのリンク
+### ゲームのリンク
 
 [こちらのリンクから遊べます！](https://251zs02966-hub.github.io/assessment/assessment.html)
